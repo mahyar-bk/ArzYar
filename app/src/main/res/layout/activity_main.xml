@@ -1,0 +1,47 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:layoutDirection="rtl" android:orientation="vertical" android:background="@drawable/sky">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/mark" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="10dp">
+            <TextView android:id="@+id/title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="ارزیار" android:textSize="26sp" android:textColor="#F4F8FF"
+            android:textStyle="bold" />
+            <TextView android:id="@+id/status" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="دریافت قیمت‌ها…" android:textSize="12sp" android:textColor="#F4F8FF"
+             />
+        </LinearLayout>
+        <ImageButton android:id="@+id/refresh" android:layout_width="48dp" android:layout_height="48dp"
+            android:src="@drawable/ic_refresh" android:contentDescription="به‌روزرسانی"
+            android:background="@drawable/field"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:gravity="center_vertical">
+        <EditText android:id="@+id/search" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1"
+            android:paddingStart="16dp" android:paddingEnd="16dp" android:background="@drawable/field"
+            android:inputType="text" android:imeOptions="actionDone" android:textSize="15sp"
+            android:hint="جستجوی نام یا نماد" android:textColorHint="#B2C4D7" android:textColor="#FFFFFF"/>
+        <TextView android:id="@+id/sort" android:layout_width="wrap_content" android:layout_height="50dp"
+            android:text="ترتیب بازار" android:textSize="13sp" android:textColor="#F4F8FF"
+            android:gravity="center" android:background="@drawable/field" android:layout_marginStart="8dp" android:padding="10dp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="4dp" android:layout_marginTop="12dp" android:background="@drawable/field">
+        <TextView android:id="@+id/gold" android:layout_width="0dp" android:layout_height="46dp"
+            android:text="طلا و سکه" android:textSize="14sp" android:textColor="#F4F8FF"
+            android:layout_weight="1" android:gravity="center" android:textStyle="bold" />
+        <TextView android:id="@+id/crypto" android:layout_width="0dp" android:layout_height="46dp"
+            android:text="رمزارز" android:textSize="14sp" android:textColor="#F4F8FF"
+            android:layout_weight="1" android:gravity="center" android:textStyle="bold" />
+        <TextView android:id="@+id/saved" android:layout_width="0dp" android:layout_height="46dp"
+            android:text="منتخب‌ها" android:textSize="14sp" android:textColor="#F4F8FF"
+            android:layout_weight="1" android:gravity="center" android:textStyle="bold" />
+    </LinearLayout>
+    <TextView android:id="@+id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="" android:textSize="12sp" android:textColor="#F4F8FF"
+            android:padding="8dp" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false" android:paddingBottom="16dp"/>
+        <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:text="" android:textSize="16sp" android:textColor="#F4F8FF"
+            android:gravity="center" android:padding="20dp" />
+        <ProgressBar android:id="@+id/loading" android:layout_width="34dp" android:layout_height="34dp" android:layout_gravity="center"/>
+    </FrameLayout>
+</LinearLayout>

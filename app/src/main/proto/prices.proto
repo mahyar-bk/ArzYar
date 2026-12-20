@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package prices;
+
+option go_package = "price_backend/internal/proto;prices";
+option java_package = "ir.mahyarbk.arzyar.remote.prices";
+option java_multiple_files = true;
+
+message PriceItem {
+  string symbol = 1;
+  string name = 2;
+  string price = 3;
+  string currency = 4;
+  string unit = 5;
+  double change_percent = 6;
+  string updated_at = 7;
+}
+
+message PriceResponse {
+  string date = 1;
+  string time = 2;
+  repeated PriceItem gold_items = 3;
+  repeated PriceItem crypto_items = 4;
+}
